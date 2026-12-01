@@ -70,27 +70,17 @@
   const passwordInput = document.getElementById('password');
   const confirmInput = document.getElementById('confirm-password');
   const pinInput = document.getElementById('security-pin');
-  const raceSelect = document.getElementById('starter-race');
   const termsInput = document.getElementById('terms');
 
   const strengthFill = document.getElementById('strength-fill');
   const strengthLabel = document.getElementById('strength-label');
   const elChips = document.querySelectorAll('.el-chip');
 
-  // Sync elemental chips <-> select dropdown
+  // Visual highlight for elemental lore chips
   elChips.forEach((chip) => {
     chip.addEventListener('click', () => {
       elChips.forEach((c) => c.classList.remove('active'));
       chip.classList.add('active');
-      if (chip.dataset.race) {
-        raceSelect.value = chip.dataset.race;
-      }
-    });
-  });
-
-  raceSelect.addEventListener('change', () => {
-    elChips.forEach((c) => {
-      c.classList.toggle('active', c.dataset.race === raceSelect.value);
     });
   });
 
@@ -183,8 +173,7 @@
 
     const payload = {
       username: usernameInput.value.trim(),
-      email: emailInput.value.trim(),
-      origin: raceSelect.options[raceSelect.selectedIndex].text
+      email: emailInput.value.trim()
     };
 
     if (API_ENDPOINT) {
@@ -207,7 +196,7 @@
 
     form.classList.add('hidden');
     successBox.classList.remove('hidden');
-    successSummary.textContent = `Utilizador "${payload.username}" (${payload.email}) preparado para ${payload.origin}.`;
+    successSummary.textContent = `Utilizador "${payload.username}" (${payload.email}) criado com sucesso. Já podes entrar no jogo!`;
   });
 
   resetBtn.addEventListener('click', () => {
