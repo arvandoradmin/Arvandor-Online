@@ -2,7 +2,8 @@
   "version": "0.2.1",
   "clientExe": "ArvandorOnline.exe",
   "authUrl": "https://dublin-upc-until-mysql.trycloudflare.com",
-  "gameServerIp": "85.243.167.197",
+  "gameServerIp": "woody-pasture.tun.ply.gg",
+  "gameServerPort": 30620,
   "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.2.1/ArvandorOnline_Client.zip",
   "notes": "Alpha 0.2.1 — Correção do spawn do jogador via RPC soberano e nome oficial no HUD."
 }
