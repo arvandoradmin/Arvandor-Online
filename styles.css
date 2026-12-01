@@ -158,6 +158,20 @@ html, body {
   color: var(--gold-bright);
 }
 
+.topnav .nav-download {
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: 1px solid rgba(56, 189, 248, 0.55);
+  background: rgba(56, 189, 248, 0.14);
+  color: #cbeeff;
+  font-weight: 600;
+}
+
+.topnav .nav-download:hover {
+  background: rgba(56, 189, 248, 0.24);
+  color: #ffffff;
+}
+
 .topnav .nav-cta {
   padding: 8px 18px;
   border-radius: 6px;
