@@ -1,6 +1,6 @@
 {
-  "version": "0.2.0",
+  "version": "0.2.1",
   "clientExe": "ArvandorOnline.exe",
-  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.2.0/ArvandorOnline_Client.zip",
-  "notes": "Alpha 0.2.0 — Login obrigatório no Launcher, entrada automática no servidor e nome oficial da personagem."
+  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.2.1/ArvandorOnline_Client.zip",
+  "notes": "Alpha 0.2.1 — Correção do spawn do jogador via RPC soberano e nome oficial no HUD."
 }
