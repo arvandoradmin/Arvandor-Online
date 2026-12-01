@@ -55,10 +55,11 @@
   tick();
 })();
 
-// Registration form & elemental affinity sync
+// Registration form logic
 (() => {
-  // Optional: set your backend API URL here when deploying a server
-  const API_ENDPOINT = '';
+  // Aponta para o teu ArvandorAuthServer (no teu PC é http://127.0.0.1:5080/api/register;
+  // para amigos de fora, substitui 127.0.0.1 pelo teu IP público ou domínio com porta 5080 aberta)
+  const API_ENDPOINT = 'http://127.0.0.1:5080/api/register';
 
   const form = document.getElementById('register-form');
   const successBox = document.getElementById('register-success');
@@ -187,9 +188,13 @@
             securityPin: pinInput.value
           })
         });
-        if (!res.ok) throw new Error('Falha no servidor');
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok) {
+          setError('username', data.error || 'Erro ao registar conta no servidor.');
+          return;
+        }
       } catch {
-        setError('username', 'Não foi possível contactar o servidor de registo.');
+        setError('username', 'Servidor de contas desligado ou inacessível (porta 5080).');
         return;
       }
     }
