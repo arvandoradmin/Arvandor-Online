@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arvandor Online — Portal Oficial &amp; Registo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="arcane-particles" aria-hidden="true"></canvas>
+  <div class="elemental-backdrop" aria-hidden="true">
+    <div class="orb orb-fire"></div>
+    <div class="orb orb-ice"></div>
+    <div class="orb orb-light"></div>
+    <div class="orb orb-void"></div>
+  </div>
+  <div class="bg-vignette" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a href="#" class="brand">
+      <div class="brand-crest" aria-hidden="true">
+        <img src="assets/arvandor-logo.jpg" alt="" />
+      </div>
+      <div>
+        <span class="brand-title">ARVANDOR ONLINE</span>
+        <span class="brand-sub">REINO DAS QUATRO FORÇAS</span>
+      </div>
+    </a>
+    <nav class="topnav">
+      <a href="#elements">Forças Elementais</a>
+      <a href="#systems">Sistemas</a>
+      <a href="#register" class="nav-cta">Criar Conta</a>
+    </nav>
+  </header>
+
+  <main class="page-wrap">
+    <section class="hero-panel" id="elements">
+      <div class="logo-stage">
+        <div class="logo-aura"></div>
+        <img
+          src="assets/arvandor-logo.jpg"
+          alt="Arvandor Online — Logotipo Oficial"
+          class="hero-logo"
+        />
+      </div>
+
+      <div class="status-strip">
+        <span class="status-dot"></span>
+        <span>SERVIDOR ALPHA • PLANÍCIES INICIAIS ONLINE</span>
+      </div>
+
+      <h1>Desperta o teu poder nas <span class="gold-text">Quatro Forças</span></h1>
+      <p class="hero-desc">
+        Cria a tua conta oficial de <strong>Arvandor Online</strong>. Domina o combate em tempo real,
+        acumula multiplicadores de experiência com o sistema <strong>M.KILL</strong> e grava o teu nome
+        na <em>Hit List</em> do servidor.
+      </p>
+
+      <div class="element-selector" role="tablist" aria-label="Afinidades Elementais">
+        <button type="button" class="el-chip active" data-element="fire" data-race="fire-vanguard">
+          <span class="el-dot fire"></span> Chama Carmesim
+        </button>
+        <button type="button" class="el-chip" data-element="ice" data-race="ice-warden">
+          <span class="el-dot ice"></span> Gelo Eterno
+        </button>
+        <button type="button" class="el-chip" data-element="light" data-race="solar-templar">
+          <span class="el-dot light"></span> Ordem Solar
+        </button>
+        <button type="button" class="el-chip" data-element="void" data-race="arcane-blade">
+          <span class="el-dot void"></span> Raio Arcano
+        </button>
+      </div>
+
+      <div class="feature-grid" id="systems">
+        <div class="feature-card">
+          <span class="feat-icon fire-glow">🔥</span>
+          <div>
+            <h3>Combos M.KILL &amp; Bónus</h3>
+            <p>Multiplicadores progressivos de EXP nos marcos de 20, 40, 60, 80 e 100 abates.</p>
+          </div>
+        </div>
+        <div class="feature-card">
+          <span class="feat-icon ice-glow">❄️</span>
+          <div>
+            <h3>Nível 115 &amp; Evolução de Classe</h3>
+            <p>Desbloqueia a mudança de classe ao Nível 50 com árvore de habilidades e atributos.</p>
+          </div>
+        </div>
+        <div class="feature-card">
+          <span class="feat-icon void-glow">⚡</span>
+          <div>
+            <h3>Economia Runos &amp; PvP Hit List</h3>
+            <p>Saques dinâmicos no terreno e sistema de vingança contra rivais.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="register-card" id="register" aria-labelledby="register-heading">
+      <div class="card-top-bar"></div>
+      <div class="card-corner tl"></div>
+      <div class="card-corner tr"></div>
+      <div class="card-corner bl"></div>
+      <div class="card-corner br"></div>
+
+      <div class="card-header">
+        <span class="card-kicker">REGISTO OFICIAL</span>
+        <h2 id="register-heading">Forjar Nova Conta</h2>
+        <p>A tua jornada em Arvandor começa com um único juramento.</p>
+      </div>
+
+      <form id="register-form" novalidate>
+        <div class="field-group">
+          <label for="username">ID de Utilizador</label>
+          <input
+            type="text"
+            id="username"
+            name="username"
+            placeholder="Ex: arvandor_knight"
+            minlength="4"
+            maxlength="16"
+            autocomplete="username"
+            required
+          />
+          <span class="field-hint">4 a 16 caracteres (letras, números ou _).</span>
+          <span class="field-error" data-error-for="username"></span>
+        </div>
+
+        <div class="field-group">
+          <label for="email">Endereço de Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="nome@exemplo.com"
+            autocomplete="email"
+            required
+          />
+          <span class="field-error" data-error-for="email"></span>
+        </div>
+
+        <div class="field-row">
+          <div class="field-group">
+            <label for="password">Palavra-passe</label>
+            <div class="input-wrap">
+              <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Mín. 8 caracteres"
+                minlength="8"
+                autocomplete="new-password"
+                required
+              />
+              <button type="button" class="toggle-pass" data-target="password" aria-label="Mostrar palavra-passe">👁</button>
+            </div>
+            <div class="strength-bar" aria-hidden="true">
+              <div class="strength-fill" id="strength-fill"></div>
+            </div>
+            <span class="field-hint" id="strength-label">Força: —</span>
+            <span class="field-error" data-error-for="password"></span>
+          </div>
+
+          <div class="field-group">
+            <label for="confirm-password">Confirmar Palavra-passe</label>
+            <div class="input-wrap">
+              <input
+                type="password"
+                id="confirm-password"
+                name="confirm-password"
+                placeholder="Repete a palavra-passe"
+                autocomplete="new-password"
+                required
+              />
+              <button type="button" class="toggle-pass" data-target="confirm-password" aria-label="Mostrar confirmação">👁</button>
+            </div>
+            <span class="field-error" data-error-for="confirm-password"></span>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field-group">
+            <label for="security-pin">PIN de Segurança (4 dígitos)</label>
+            <input
+              type="password"
+              id="security-pin"
+              name="security-pin"
+              placeholder="••••"
+              inputmode="numeric"
+              maxlength="4"
+              required
+            />
+            <span class="field-hint">Protege trocas e personagens.</span>
+            <span class="field-error" data-error-for="security-pin"></span>
+          </div>
+
+          <div class="field-group">
+            <label for="starter-race">Afinidade Elemental</label>
+            <select id="starter-race" name="starter-race">
+              <option value="fire-vanguard">🔥 Chama Carmesim (Vanguarda)</option>
+              <option value="ice-warden">❄️ Gelo Eterno (Guardião)</option>
+              <option value="solar-templar">☀️ Ordem Solar (Templário)</option>
+              <option value="arcane-blade">⚡ Raio Arcano (Lâmina)</option>
+            </select>
+          </div>
+        </div>
+
+        <label class="checkbox-row">
+          <input type="checkbox" id="terms" name="terms" required />
+          <span>Aceito as <a href="#terms-info">Regras do Servidor</a> e a Política de Privacidade de Arvandor Online.</span>
+        </label>
+        <span class="field-error" data-error-for="terms"></span>
+
+        <button type="submit" class="submit-btn" id="submit-btn">
+          <span class="btn-glow"></span>
+          <span>ENTRAR EM ARVANDOR</span>
+        </button>
+      </form>
+
+      <div id="register-success" class="success-box hidden" role="status">
+        <div class="success-icon">✦</div>
+        <h3>Juramento Selado!</h3>
+        <p id="success-summary"></p>
+        <button type="button" id="reset-btn" class="secondary-btn">Registar outra conta</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="terms-info">
+    <p>© 2026 Arvandor Online • Todos os direitos reservados • Construído em Godot 4.7.2 &amp; Blender</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

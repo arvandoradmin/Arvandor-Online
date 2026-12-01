@@ -1,0 +1,221 @@
+// 4-Elemental Ambient Particles (Fire, Ice, Solar, Arcane Void)
+(() => {
+  const canvas = document.getElementById('arcane-particles');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  let w = 0;
+  let h = 0;
+  const particles = [];
+  const COUNT = 64;
+  const ELEMENT_COLORS = [
+    '255, 107, 43',   // Fire
+    '56, 189, 248',   // Ice
+    '250, 204, 21',   // Solar Gold
+    '168, 85, 247'    // Arcane Violet
+  ];
+
+  function resize() {
+    w = canvas.width = window.innerWidth;
+    h = canvas.height = window.innerHeight;
+  }
+
+  function spawn(randomY = false) {
+    const color = ELEMENT_COLORS[Math.floor(Math.random() * ELEMENT_COLORS.length)];
+    return {
+      x: Math.random() * w,
+      y: randomY ? Math.random() * h : h + 12,
+      r: 1.1 + Math.random() * 2.3,
+      vy: -(0.24 + Math.random() * 0.60),
+      vx: (Math.random() - 0.5) * 0.35,
+      alpha: 0.22 + Math.random() * 0.55,
+      color
+    };
+  }
+
+  resize();
+  window.addEventListener('resize', resize);
+  for (let i = 0; i < COUNT; i++) particles.push(spawn(true));
+
+  function tick() {
+    ctx.clearRect(0, 0, w, h);
+    for (let i = 0; i < particles.length; i++) {
+      const p = particles[i];
+      p.x += p.vx;
+      p.y += p.vy;
+      if (p.y < -12) particles[i] = spawn(false);
+
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+      ctx.fillStyle = `rgba(${p.color}, ${p.alpha})`;
+      ctx.fill();
+    }
+    requestAnimationFrame(tick);
+  }
+
+  tick();
+})();
+
+// Registration form & elemental affinity sync
+(() => {
+  // Optional: set your backend API URL here when deploying a server
+  const API_ENDPOINT = '';
+
+  const form = document.getElementById('register-form');
+  const successBox = document.getElementById('register-success');
+  const successSummary = document.getElementById('success-summary');
+  const resetBtn = document.getElementById('reset-btn');
+
+  const usernameInput = document.getElementById('username');
+  const emailInput = document.getElementById('email');
+  const passwordInput = document.getElementById('password');
+  const confirmInput = document.getElementById('confirm-password');
+  const pinInput = document.getElementById('security-pin');
+  const raceSelect = document.getElementById('starter-race');
+  const termsInput = document.getElementById('terms');
+
+  const strengthFill = document.getElementById('strength-fill');
+  const strengthLabel = document.getElementById('strength-label');
+  const elChips = document.querySelectorAll('.el-chip');
+
+  // Sync elemental chips <-> select dropdown
+  elChips.forEach((chip) => {
+    chip.addEventListener('click', () => {
+      elChips.forEach((c) => c.classList.remove('active'));
+      chip.classList.add('active');
+      if (chip.dataset.race) {
+        raceSelect.value = chip.dataset.race;
+      }
+    });
+  });
+
+  raceSelect.addEventListener('change', () => {
+    elChips.forEach((c) => {
+      c.classList.toggle('active', c.dataset.race === raceSelect.value);
+    });
+  });
+
+  // Toggle password visibility
+  document.querySelectorAll('.toggle-pass').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const target = document.getElementById(btn.dataset.target);
+      if (!target) return;
+      target.type = target.type === 'password' ? 'text' : 'password';
+    });
+  });
+
+  // Restrict PIN input to 4 digits
+  pinInput.addEventListener('input', () => {
+    pinInput.value = pinInput.value.replace(/\D/g, '').slice(0, 4);
+  });
+
+  // Password strength meter
+  passwordInput.addEventListener('input', () => {
+    const val = passwordInput.value;
+    let score = 0;
+    if (val.length >= 8) score++;
+    if (/[A-Z]/.test(val)) score++;
+    if (/[0-9]/.test(val)) score++;
+    if (/[^A-Za-z0-9]/.test(val)) score++;
+
+    const widths = ['0%', '28%', '55%', '80%', '100%'];
+    const labels = ['—', 'Fraca', 'Média', 'Forte', 'Excelente'];
+    const colors = ['#f25c54', '#f25c54', '#facc15', '#38bdf8', '#38d399'];
+
+    strengthFill.style.width = widths[score];
+    strengthFill.style.background = colors[score];
+    strengthLabel.textContent = `Força: ${labels[score]}`;
+  });
+
+  function setError(field, msg) {
+    const el = document.querySelector(`[data-error-for="${field}"]`);
+    if (el) el.textContent = msg || '';
+  }
+
+  function clearErrors() {
+    document.querySelectorAll('.field-error').forEach((el) => {
+      el.textContent = '';
+    });
+  }
+
+  function validate() {
+    clearErrors();
+    let ok = true;
+
+    const user = usernameInput.value.trim();
+    if (!/^[a-zA-Z0-9_]{4,16}$/.test(user)) {
+      setError('username', 'Usa 4 a 16 caracteres (apenas letras, números ou _).');
+      ok = false;
+    }
+
+    const email = emailInput.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      setError('email', 'Introduz um endereço de email válido.');
+      ok = false;
+    }
+
+    const pass = passwordInput.value;
+    if (pass.length < 8) {
+      setError('password', 'A palavra-passe precisa de pelo menos 8 caracteres.');
+      ok = false;
+    }
+
+    if (confirmInput.value !== pass || !confirmInput.value) {
+      setError('confirm-password', 'As palavras-passe não coincidem.');
+      ok = false;
+    }
+
+    if (!/^\d{4}$/.test(pinInput.value)) {
+      setError('security-pin', 'O PIN deve ter exatamente 4 dígitos.');
+      ok = false;
+    }
+
+    if (!termsInput.checked) {
+      setError('terms', 'Tens de aceitar as regras do servidor para continuar.');
+      ok = false;
+    }
+
+    return ok;
+  }
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!validate()) return;
+
+    const payload = {
+      username: usernameInput.value.trim(),
+      email: emailInput.value.trim(),
+      origin: raceSelect.options[raceSelect.selectedIndex].text
+    };
+
+    if (API_ENDPOINT) {
+      try {
+        const res = await fetch(API_ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            ...payload,
+            password: passwordInput.value,
+            securityPin: pinInput.value
+          })
+        });
+        if (!res.ok) throw new Error('Falha no servidor');
+      } catch {
+        setError('username', 'Não foi possível contactar o servidor de registo.');
+        return;
+      }
+    }
+
+    form.classList.add('hidden');
+    successBox.classList.remove('hidden');
+    successSummary.textContent = `Utilizador "${payload.username}" (${payload.email}) preparado para ${payload.origin}.`;
+  });
+
+  resetBtn.addEventListener('click', () => {
+    form.reset();
+    strengthFill.style.width = '0%';
+    strengthLabel.textContent = 'Força: —';
+    clearErrors();
+    successBox.classList.add('hidden');
+    form.classList.remove('hidden');
+  });
+})();
