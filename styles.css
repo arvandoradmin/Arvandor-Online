@@ -118,10 +118,9 @@ html, body {
 }
 
 .brand-crest img {
-  width: 155%;
-  height: 155%;
-  object-fit: cover;
-  mix-blend-mode: screen;
+  width: 135%;
+  height: 135%;
+  object-fit: contain;
 }
 
 .brand-title {
@@ -204,8 +203,7 @@ html, body {
   width: min(100%, 490px);
   height: auto;
   display: block;
-  mix-blend-mode: screen;
-  filter: drop-shadow(0 10px 26px rgba(0, 0, 0, 0.85)) contrast(1.08) saturate(1.1);
+  filter: drop-shadow(0 12px 26px rgba(0, 0, 0, 0.75)) saturate(1.08);
   animation: floatLogo 6s ease-in-out infinite;
   user-select: none;
 }
