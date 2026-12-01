@@ -1,6 +1,6 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "clientExe": "ArvandorOnline.exe",
-  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.1.1/ArvandorOnline_Client.zip",
-  "notes": "Alpha 0.1.1 — Logotipo Arvandor no arranque e ligação automática ao servidor."
+  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.1.2/ArvandorOnline_Client.zip",
+  "notes": "Alpha 0.1.2 — Ecrã de Login oficial ligado ao Servidor Soberano e contas SQLite."
 }
