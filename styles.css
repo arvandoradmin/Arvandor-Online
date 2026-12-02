@@ -625,8 +625,10 @@ input:focus, select:focus {
 
 /* World Map & Sectors Section */
 .world-map-section {
-  grid-column: 1 / -1;
   position: relative;
+  z-index: 6;
+  width: min(1184px, calc(100% - 56px));
+  margin: 0 auto 44px;
   background: var(--bg-card);
   border: 1px solid var(--gold-dim);
   border-radius: 14px;
@@ -634,7 +636,6 @@ input:focus, select:focus {
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.04);
   backdrop-filter: blur(14px);
   overflow: hidden;
-  margin-top: 8px;
 }
 
 .world-map-header {
