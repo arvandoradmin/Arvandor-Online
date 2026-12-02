@@ -1,9 +1,9 @@
 {
-  "version": "0.2.2",
+  "version": "0.2.3",
   "clientExe": "ArvandorOnline.exe",
   "authUrl": "https://humanity-executives-engaging-margaret.trycloudflare.com",
   "gameServerIp": "147.185.221.217",
   "gameServerPort": 30620,
-  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.2.2/ArvandorOnline_Client.zip",
-  "notes": "Alpha 0.2.2 — Barra de progresso no arranque, entrada direta sem ecrã de login, árvore corrigida, mar a Norte e limites do mapa."
+  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.2.3/ArvandorOnline_Client.zip",
+  "notes": "Alpha 0.2.3 — Entrada limpa sem ecra cinzento/HUD antes do spawn e fallback automatico local."
 }
