@@ -1,9 +1,9 @@
 {
-  "version": "0.2.11",
+  "version": "0.3.0",
   "clientExe": "ArvandorOnline.exe",
   "authUrl": "https://humanity-executives-engaging-margaret.trycloudflare.com",
   "gameServerIp": "147.185.221.217",
   "gameServerPort": 30620,
-  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.2.11/ArvandorOnline_Client.zip",
-  "notes": "Alpha 0.2.11 — Tochas de fogo no topo das 6 torres da Cidadela."
+  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.3.0/ArvandorOnline_Client.zip",
+  "notes": "Alpha 0.3.0 — Selecao de Personagem 3D (Guerreiro e Arqueiro) + Classe Arqueiro."
 }
