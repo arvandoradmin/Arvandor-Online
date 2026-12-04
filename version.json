@@ -1,9 +1,9 @@
 {
-  "version": "0.3.11",
+  "version": "0.3.12",
   "clientExe": "ArvandorOnline.exe",
   "authUrl": "https://budapest-presents-granny-endorsement.trycloudflare.com",
   "gameServerIp": "147.185.221.217",
   "gameServerPort": 30620,
-  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.3.11/ArvandorOnline_Client.zip",
-  "notes": "Alpha 0.3.11 — Micro-particulas radiais ultrafinas de alta resolucao na ponta da seta (sem quadrados)."
+  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.3.12/ArvandorOnline_Client.zip",
+  "notes": "Alpha 0.3.12 — Aura de luz na ponta da seta (sem bola de neve), escala por nivel elemental (Lv1-Lv5) e aura redonda envolvente no punho do arco."
 }
