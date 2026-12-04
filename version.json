@@ -1,9 +1,9 @@
 {
-  "version": "0.3.6",
+  "version": "0.3.7",
   "clientExe": "ArvandorOnline.exe",
   "authUrl": "https://trip-composition-fixtures-seeking.trycloudflare.com",
   "gameServerIp": "147.185.221.217",
   "gameServerPort": 30620,
-  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.3.6/ArvandorOnline_Client.zip",
-  "notes": "Alpha 0.3.6 — Setas do Arqueiro acompanham mobs em movimento e tolerancia de alcance em kiting."
+  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.3.7/ArvandorOnline_Client.zip",
+  "notes": "Alpha 0.3.7 — Flechas mais visiveis com rasto luminoso dourado a acompanhar o alvo em movimento."
 }
