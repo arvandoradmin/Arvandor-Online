@@ -1,9 +1,9 @@
 {
-  "version": "0.3.9",
+  "version": "0.3.10",
   "clientExe": "ArvandorOnline.exe",
   "authUrl": "https://temple-worked-vegetables-reception.trycloudflare.com",
   "gameServerIp": "147.185.221.217",
   "gameServerPort": 30620,
-  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.3.9/ArvandorOnline_Client.zip",
-  "notes": "Alpha 0.3.9 — Arqueiro dispara 1 movimento de ataque por seta (sem segunda animacao vazia)."
+  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.3.10/ArvandorOnline_Client.zip",
+  "notes": "Alpha 0.3.10 — Corda preta fininha, protecao ornamental no arco com gema, setas mais fininhas e ataque unico."
 }
