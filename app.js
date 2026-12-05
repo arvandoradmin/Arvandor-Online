@@ -58,7 +58,7 @@
 // Registration form logic
 (() => {
   // Aponta para o teu ArvandorAuthServer via túnel HTTPS (ou lê de version.json)
-  let API_ENDPOINT = 'https://exec-roller-wholesale-arnold.trycloudflare.com/api/register';
+  let API_ENDPOINT = 'https://saturn-impaired-throw-telling.trycloudflare.com/api/register';
   fetch('./version.json', { cache: 'no-store' })
     .then((r) => (r.ok ? r.json() : null))
     .then((cfg) => {
