@@ -1,9 +1,9 @@
 {
-  "version": "0.3.15",
+  "version": "0.3.16",
   "clientExe": "ArvandorOnline.exe",
-  "authUrl": "https://intelligent-aimed-psi-kurt.trycloudflare.com",
+  "authUrl": "https://fire-affiliate-gmc-pros.trycloudflare.com",
   "gameServerIp": "147.185.221.217",
   "gameServerPort": 30620,
-  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.3.15/ArvandorOnline_Client.zip",
-  "notes": "Alpha 0.3.15 - Warrior: combo completo ATTACK_01 -> ATTACK_02 -> ATTACK_03 (mocap CC0) e retrato do HUD corrigido. Archer: novo cabelo CC0 (rabo-de-cavalo) sem capuz."
+  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.3.16/ArvandorOnline_Client.zip",
+  "notes": "Alpha 0.3.16 - Scout: nova armadura branca e dourada com asas, tasset, botas e manoplas. Warrior: asas douradas nas costas com todas as animacoes de combate preservadas."
 }
