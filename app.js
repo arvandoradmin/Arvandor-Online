@@ -58,7 +58,7 @@
 // Registration form logic
 (() => {
   // Aponta para o teu ArvandorAuthServer via túnel HTTPS (ou lê de version.json)
-  let API_ENDPOINT = 'https://smile-updated-trance-cincinnati.trycloudflare.com/api/register';
+  let API_ENDPOINT = 'https://compliance-writings-ourselves-administration.trycloudflare.com/api/register';
   fetch('./version.json', { cache: 'no-store' })
     .then((r) => (r.ok ? r.json() : null))
     .then((cfg) => {
