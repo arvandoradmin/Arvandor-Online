@@ -58,7 +58,7 @@
 // Registration form logic
 (() => {
   // Aponta para o teu ArvandorAuthServer via túnel HTTPS (ou lê de version.json)
-  let API_ENDPOINT = 'https://thriller-introductory-medieval-notebooks.trycloudflare.com/api/register';
+  let API_ENDPOINT = 'https://ends-ment-alloy-stations.trycloudflare.com/api/register';
   fetch('./version.json', { cache: 'no-store' })
     .then((r) => (r.ok ? r.json() : null))
     .then((cfg) => {
