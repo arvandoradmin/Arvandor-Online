@@ -1,9 +1,9 @@
 {
-  "version": "0.3.19",
+  "version": "0.3.20",
   "clientExe": "ArvandorOnline.exe",
   "authUrl": "https://hence-vernon-bench-architectural.trycloudflare.com",
   "gameServerIp": "147.185.221.217",
   "gameServerPort": 30620,
-  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.3.19/ArvandorOnline_Client.zip",
-  "notes": "Alpha 0.3.19 - Efeito elemental semi-transparente no punho do arco e no farpao da seta (nucleo + anel orbital + estrela) e movimentacao por clique no chao com camara livre pelo botao direito."
+  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.3.20/ArvandorOnline_Client.zip",
+  "notes": "Alpha 0.3.20 - NPC da Tesouraria Pessoal (transferencia de itens e Runos com arrastar e confirmar) e arquitetura modular (GameRoot, MobBaseController, ClassDefinition, ItemRegistry)."
 }
