@@ -58,7 +58,7 @@
 // Registration form logic
 (() => {
   // Aponta para o teu ArvandorAuthServer via túnel HTTPS (ou lê de version.json)
-  let API_ENDPOINT = 'https://reservation-galleries-transition-jewellery.trycloudflare.com/api/register';
+  let API_ENDPOINT = 'https://assume-victorian-magical-marks.trycloudflare.com/api/register';
   fetch('./version.json', { cache: 'no-store' })
     .then((r) => (r.ok ? r.json() : null))
     .then((cfg) => {
