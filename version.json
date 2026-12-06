@@ -1,9 +1,9 @@
 {
-  "version": "0.3.16",
+  "version": "0.3.17",
   "clientExe": "ArvandorOnline.exe",
-  "authUrl": "https://except-adams-contacting-resorts.trycloudflare.com",
+  "authUrl": "https://fire-affiliate-gmc-pros.trycloudflare.com",
   "gameServerIp": "147.185.221.217",
   "gameServerPort": 30620,
-  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.3.16/ArvandorOnline_Client.zip",
-  "notes": "Alpha 0.3.16 - Scout: nova armadura branca e dourada com asas, tasset, botas e manoplas. Warrior: asas douradas nas costas com todas as animacoes de combate preservadas."
+  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.3.17/ArvandorOnline_Client.zip",
+  "notes": "Alpha 0.3.17 - Agua realista junto as muralhas do castelo, novos lobos (Dire Wolf) com mais spawns, colisoes fisicas e desvio de obstaculos nos mobs, Runos pickup corrigido e Chat Multiplayer (Local + Global GM)."
 }
