@@ -1,9 +1,9 @@
 {
-  "version": "0.3.18",
+  "version": "0.3.19",
   "clientExe": "ArvandorOnline.exe",
   "authUrl": "https://gasoline-flickr-assists-brunswick.trycloudflare.com",
   "gameServerIp": "147.185.221.217",
   "gameServerPort": 30620,
-  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.3.18/ArvandorOnline_Client.zip",
-  "notes": "Alpha 0.3.18 - Scout com calcas brancas e cinto/tasset ajustado, ataque continuo do Arqueiro com arco apontado (cancela ao matar o mob ou clicar no chao) e respawn dos mobs diretamente no chao."
+  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.3.19/ArvandorOnline_Client.zip",
+  "notes": "Alpha 0.3.19 - Efeito elemental semi-transparente no punho do arco e no farpao da seta (nucleo + anel orbital + estrela) e movimentacao por clique no chao estilo Rohan Online com camara livre pelo botao direito."
 }
