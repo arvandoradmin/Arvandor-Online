@@ -220,3 +220,63 @@
     form.classList.remove('hidden');
   });
 })();
+
+(() => {
+  const grid = document.getElementById('sector-coords-grid');
+  const readout = document.getElementById('sector-coord-readout');
+  if (!grid || !readout) return;
+
+  const cols = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J'];
+  let activeBtn = null;
+
+  function selectSector(colIdx, rowIdx, btn) {
+    const id = `${cols[colIdx]}${rowIdx + 1}`;
+    const xMin = -720 + colIdx * 160;
+    const xMax = xMin + 160;
+    const zMin = -80 + rowIdx * 160;
+    const zMax = zMin + 160;
+    const cx = xMin + 80;
+    const cz = zMin + 80;
+
+    if (activeBtn) {
+      activeBtn.style.borderColor = activeBtn.dataset.core === '1'
+        ? 'rgba(246, 213, 120, 0.85)'
+        : 'rgba(130, 165, 130, 0.35)';
+      activeBtn.style.background = activeBtn.dataset.core === '1'
+        ? 'rgba(212, 165, 62, 0.24)'
+        : 'rgba(24, 34, 42, 0.82)';
+    }
+    activeBtn = btn;
+    btn.style.borderColor = '#ffd56b';
+    btn.style.background = 'rgba(212, 165, 62, 0.38)';
+
+    const tag = (colIdx === 4 && rowIdx === 0) ? ' • Quadrante Inicial (Cidadela & Planícies)' : '';
+    readout.innerHTML =
+      `<strong style="color:#ffd56b;">Sector ${id}${tag}</strong><br/>` +
+      `Limites Globais: <code>X [${xMin}, ${xMax}]</code> | <code>Z [${zMin}, ${zMax}]</code> &nbsp;•&nbsp; ` +
+      `Centro: <code>(${cx}, ${cz})</code> &nbsp;•&nbsp; Origem Local (0,0): <code>(${xMin}, ${zMin})</code>`;
+  }
+
+  for (let r = 0; r < 10; r++) {
+    for (let c = 0; c < 10; c++) {
+      const id = `${cols[c]}${r + 1}`;
+      const isCore = (c === 4 && r === 0);
+      const xCenter = -720 + c * 160 + 80;
+      const zCenter = -80 + r * 160 + 80;
+
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.dataset.core = isCore ? '1' : '0';
+      btn.innerHTML = `<div style="font-weight:700;font-size:0.78rem;">${id}</div><div style="font-size:0.64rem;opacity:0.78;">${xCenter},${zCenter}</div>`;
+      btn.style.cssText =
+        `padding:6px 4px;border-radius:6px;cursor:pointer;text-align:center;color:${isCore ? '#ffe89e' : '#dbe7dd'};` +
+        `border:1px solid ${isCore ? 'rgba(246,213,120,0.85)' : 'rgba(130,165,130,0.35)'};` +
+        `background:${isCore ? 'rgba(212,165,62,0.24)' : 'rgba(24,34,42,0.82)'};`;
+
+      btn.addEventListener('click', () => selectSector(c, r, btn));
+      grid.appendChild(btn);
+
+      if (isCore) selectSector(c, r, btn);
+    }
+  }
+})();
