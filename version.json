@@ -1,9 +1,9 @@
 {
-  "version": "0.3.23",
+  "version": "0.3.24",
   "clientExe": "ArvandorOnline.exe",
   "authUrl": "https://videos-greater-computing-refugees.trycloudflare.com",
   "gameServerIp": "147.185.221.217",
   "gameServerPort": 30620,
-  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.3.23/ArvandorOnline_Client.zip",
-  "notes": "Alpha 0.3.23 - Floating Damage Numbers (numeros de dano autoritativos estilo R.O.H.A.N.) e Aggro por ataque a distancia + Leash de retorno para mobs."
+  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.3.24/ArvandorOnline_Client.zip",
+  "notes": "Alpha 0.3.24 - Mundo Global continuo 1600m x 1600m (100 quadrantes A1-J10 com streaming modular, E1 como quadrante inicial), indicador de Sector + Coordenadas no HUD e Floating Damage Numbers com dano elemental (normal + azul)."
 }
