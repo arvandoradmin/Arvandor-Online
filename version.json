@@ -1,9 +1,9 @@
 {
-  "version": "0.3.22",
+  "version": "0.3.23",
   "clientExe": "ArvandorOnline.exe",
   "authUrl": "https://refinance-scholar-bias-barely.trycloudflare.com",
   "gameServerIp": "147.185.221.217",
   "gameServerPort": 30620,
-  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.3.22/ArvandorOnline_Client.zip",
-  "notes": "Alpha 0.3.22 - Novo Lobby 3D de Personagens (3 slots por conta, DELETE/START/CREATE com nomes unicos globais e classes Guardian & Scout equipadas) e Boss Malakor visivel apenas apos aceitar a quest."
+  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.3.23/ArvandorOnline_Client.zip",
+  "notes": "Alpha 0.3.23 - Floating Damage Numbers (numeros de dano autoritativos estilo R.O.H.A.N.) e Aggro por ataque a distancia + Leash de retorno para mobs."
 }
