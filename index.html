@@ -228,56 +228,69 @@
 
       <div class="world-map-header">
         <div>
-          <span class="card-kicker">CARTOGRAFIA OFICIAL • GRELHA A1–J10</span>
-          <h2 id="world-map-heading">Mapa de Sectores de Arvandor</h2>
-          <p>Visão geral da grelha regional de 100 sectores (A–J × 1–10) com a localização atual das Planícies Iniciais.</p>
+          <span class="card-kicker">CARTOGRAFIA OFICIAL • GRELHA GLOBAL A1–J10</span>
+          <h2 id="world-map-heading">Mapa Global de Sectores de Arvandor</h2>
+          <p>Mundo contínuo de <strong>1600m × 1600m</strong> dividido em 100 quadrantes de <strong>160m × 160m</strong> (A–J × 1–10), com terreno global gerado e <em>streaming</em> ativo.</p>
         </div>
         <div class="sector-pill">
           <span class="status-dot"></span>
-          <span>QUADRANTE ATIVO: <strong>E1–F2 (ZONA NORTE)</strong></span>
+          <span>QUADRANTE INICIAL: <strong>E1 (160m × 160m)</strong></span>
         </div>
       </div>
 
       <div class="world-map-grid">
-        <a href="assets/world_sector_grid.png" target="_blank" rel="noopener" class="world-map-frame" title="Abrir mapa de sectores em tamanho completo">
-          <img src="assets/world_sector_grid.png" alt="Mapa de sectores A1 a J10 de Arvandor Online com a Cidadela e Planícies Iniciais no quadrante E1–F2" loading="lazy" />
+        <a href="assets/world_sector_grid.png" target="_blank" rel="noopener" class="world-map-frame" title="Abrir mapa global de sectores em tamanho completo">
+          <img src="assets/world_sector_grid.png" alt="Mapa global de sectores A1 a J10 de Arvandor Online com todo o terreno gerado e quadrante inicial E1" loading="lazy" />
           <span class="map-zoom-hint">🔍 Clicar para ampliar</span>
         </a>
 
         <div class="world-map-details">
           <div class="map-info-card active-zone">
             <div class="map-info-head">
-              <span class="sector-tag gold">E1–F1</span>
-              <h3>Cidadela Real (Zona Segura)</h3>
+              <span class="sector-tag gold">E1</span>
+              <h3>Cidadela Real &amp; Planícies Iniciais</h3>
             </div>
             <p>
-              Fortaleza centrada na borda norte da região (<code>Z ≤ -76</code>). Área protegida contra PvP onde os aventureiros
-              renascem, compram suprimentos na <strong>Tenda de Poções</strong> e preparam as suas expedições.
+              Quadrante inicial (<code>X ∈ [-80, +80]</code>, <code>Z ∈ [-80, +80]</code>). Inclui a Cidadela (Zona Segura a norte, <code>Z ≤ -76</code>),
+              o <strong>Rei de Arvandor</strong>, Tenda de Poções, Tesouraria e as Planícies Iniciais até à fronteira sul (<code>Z = 68</code>).
             </p>
           </div>
 
           <div class="map-info-card">
             <div class="map-info-head">
-              <span class="sector-tag emerald">E2–F2</span>
-              <h3>Planícies Iniciais (Mundo Aberto)</h3>
+              <span class="sector-tag emerald">A1–J10 (99 Quadrantes)</span>
+              <h3>Terreno Global Contínuo (1600m × 1600m)</h3>
             </div>
             <p>
-              Território a sul das escadas da Cidadela (<code>Z &gt; -76</code>), atravessado pela estrada de terra principal.
-              Alberga os primeiros combates contra lobos selvagens, saques de <strong>Runos</strong> e PvP aberto com <em>Hit List</em>.
+              Todos os restantes 99 quadrantes já possuem terreno contínuo gerado em Blender sem barreiras internas,
+              permitindo explorar livremente até às zonas reservadas para futuros castelos (como o <strong>Castelo dos Scouts</strong>), aldeias e <em>Dungeons</em>.
             </p>
           </div>
 
           <div class="map-info-card muted">
             <div class="map-info-head">
-              <span class="sector-tag slate">A1–D10 • G1–J10 • E3–F10</span>
-              <h3>Sectores em Expansão</h3>
+              <span class="sector-tag slate">0–160m POR SECTOR</span>
+              <h3>Plano de Coordenadas por Quadrante</h3>
             </div>
             <p>
-              Os restantes 96 sectores da grelha encontram-se reservados sem terreno para futuras atualizações:
-              florestas a Oeste e Este, continuação da estrada sul, acampamentos de nível médio e entradas de <em>Dungeons</em>.
+              Cada sector mede <code>160m × 160m</code> com coordenadas locais <code>(0..160)</code> e centro em <code>(80, 80)</code>.
+              Seleciona qualquer quadrante na grelha abaixo para consultar os seus limites exatos e centro global.
             </p>
           </div>
         </div>
+      </div>
+
+      <div id="sector-coords-explorer" style="margin-top: 26px; padding-top: 20px; border-top: 1px solid rgba(212, 175, 85, 0.22);">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 14px;">
+          <div>
+            <span class="card-kicker">SISTEMA DE COORDENADAS • A1–J10</span>
+            <h3 style="margin: 4px 0 0; color: #f6d578;">Mapa Interativo de Coordenadas por Sector</h3>
+          </div>
+          <div id="sector-coord-readout" style="background: rgba(12, 16, 26, 0.9); border: 1px solid rgba(212, 175, 85, 0.45); border-radius: 8px; padding: 10px 14px; font-size: 0.92rem; color: #e2e8f0;">
+            Seleciona um quadrante abaixo para ver as coordenadas.
+          </div>
+        </div>
+        <div id="sector-coords-grid" style="display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 5px;"></div>
       </div>
     </section>
 
