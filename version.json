@@ -1,9 +1,9 @@
 {
-  "version": "0.3.21",
+  "version": "0.3.22",
   "clientExe": "ArvandorOnline.exe",
-  "authUrl": "https://kodak-remote-bubble-around.trycloudflare.com",
+  "authUrl": "https://dom-pittsburgh-aside-clark.trycloudflare.com",
   "gameServerIp": "147.185.221.217",
   "gameServerPort": 30620,
-  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.3.21/ArvandorOnline_Client.zip",
-  "notes": "Alpha 0.3.21 - Quest Lv.5 do Rei de Arvandor com Boss Malakor (Demonio do Sul, conclusao unica), combo completo do Guerreiro (Ataque 3), colisao otimizada das arvores e legenda fixada no Chat Global."
+  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.3.22/ArvandorOnline_Client.zip",
+  "notes": "Alpha 0.3.22 - Novo Lobby 3D de Personagens (3 slots por conta, DELETE/START/CREATE com nomes unicos globais e classes Guardian & Scout equipadas) e Boss Malakor visivel apenas apos aceitar a quest."
 }
