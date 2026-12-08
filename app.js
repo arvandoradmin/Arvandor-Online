@@ -58,7 +58,7 @@
 // Registration form logic
 (() => {
   // Aponta para o teu ArvandorAuthServer via túnel HTTPS (ou lê de version.json)
-  let API_ENDPOINT = 'https://equity-monkey-such-highland.trycloudflare.com/api/register';
+  let API_ENDPOINT = 'https://swing-constructed-cyber-volt.trycloudflare.com/api/register';
   fetch('./version.json', { cache: 'no-store' })
     .then((r) => (r.ok ? r.json() : null))
     .then((cfg) => {
