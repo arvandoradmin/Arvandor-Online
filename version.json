@@ -1,9 +1,9 @@
 {
-  "version": "0.3.24",
+  "version": "0.3.25",
   "clientExe": "ArvandorOnline.exe",
   "authUrl": "https://coat-distributors-celtic-retailers.trycloudflare.com",
   "gameServerIp": "147.185.221.217",
   "gameServerPort": 30620,
-  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.3.24/ArvandorOnline_Client.zip",
-  "notes": "Alpha 0.3.24 - Mundo Global continuo 1600m x 1600m (100 quadrantes A1-J10 com streaming modular, E1 como quadrante inicial), indicador de Sector + Coordenadas no HUD e Floating Damage Numbers com dano elemental (normal + azul)."
+  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.3.25/ArvandorOnline_Client.zip",
+  "notes": "Alpha 0.3.25 - Cidadela Gotica dos Scouts (Sector I8) em cantaria Lioz com janelas douradas estilo Guardian e escadaria/pátio/Salão do Rei acessiveis, estrada continua E1 -> Centro -> I8 com relva/vegetacao e persistencia global completa."
 }
