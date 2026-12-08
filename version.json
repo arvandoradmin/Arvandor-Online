@@ -1,9 +1,9 @@
 {
-  "version": "0.3.25",
+  "version": "0.3.26",
   "clientExe": "ArvandorOnline.exe",
   "authUrl": "https://greensboro-rico-sugar-cyber.trycloudflare.com",
   "gameServerIp": "147.185.221.217",
   "gameServerPort": 30620,
-  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.3.25/ArvandorOnline_Client.zip",
-  "notes": "Alpha 0.3.25 - Cidadela Gotica dos Scouts (Sector I8) em cantaria Lioz com janelas douradas estilo Guardian e escadaria/pátio/Salão do Rei acessiveis, estrada continua E1 -> Centro -> I8 com relva/vegetacao e persistencia global completa."
+  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.3.26/ArvandorOnline_Client.zip",
+  "notes": "Alpha 0.3.26 - Fortaleza / Castelo dos Guardioes (Sector E1/D1/F1) em promontorio de 250x260m (180x190m interiores) com Portao Sul, Praca Central, Mercado, Arena de Treino, Acropole Real e streaming costeiro; Portais Antigos (PortalGuardians e PortalScouts) atualizados com vortice fBm e micro-particulas suaves sem arestas quadradas."
 }
