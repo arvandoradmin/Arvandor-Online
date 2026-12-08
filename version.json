@@ -1,9 +1,9 @@
 {
-  "version": "0.3.26",
+  "version": "0.3.27",
   "clientExe": "ArvandorOnline.exe",
   "authUrl": "https://hash-tennis-anything-midi.trycloudflare.com",
   "gameServerIp": "147.185.221.217",
   "gameServerPort": 30620,
-  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.3.26/ArvandorOnline_Client.zip",
-  "notes": "Alpha 0.3.26 - Fortaleza / Castelo dos Guardioes (Sector E1/D1/F1) em promontorio de 250x260m (180x190m interiores) com Portao Sul, Praca Central, Mercado, Arena de Treino, Acropole Real e streaming costeiro; Portais Antigos (PortalGuardians e PortalScouts) atualizados com vortice fBm e micro-particulas suaves sem arestas quadradas."
+  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.3.27/ArvandorOnline_Client.zip",
+  "notes": "Alpha 0.3.27 - Otimizacao completa do teletransporte entre Portais Antigos (sem perda visual): streaming escalonado com pre-aquecimento e descarga gradual, grelha espacial O(1) de vegetacao, cache de colisoes/texturas e motor fisico Jolt Physics (0.06-2.9ms sync, ~140-165 FPS constantes)."
 }
