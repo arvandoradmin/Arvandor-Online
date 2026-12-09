@@ -1,9 +1,9 @@
 {
-  "version": "0.3.27",
+  "version": "0.3.28",
   "clientExe": "ArvandorOnline.exe",
   "authUrl": "https://swing-constructed-cyber-volt.trycloudflare.com",
   "gameServerIp": "147.185.221.217",
   "gameServerPort": 30620,
-  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.3.27/ArvandorOnline_Client.zip",
-  "notes": "Alpha 0.3.27 - Otimizacao completa do teletransporte entre Portais Antigos (sem perda visual): streaming escalonado com pre-aquecimento e descarga gradual, grelha espacial O(1) de vegetacao, cache de colisoes/texturas e motor fisico Jolt Physics (0.06-2.9ms sync, ~140-165 FPS constantes)."
+  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.3.28/ArvandorOnline_Client.zip",
+  "notes": "Alpha 0.3.28 - Decoracao vegetal 3D (hera procedural 24m) concluida na Scout Citadel e no Castelo dos Guardians, e correcao da linha de costa/penhasco junto as escadarias do Castelo dos Guardians (sem frestas ou quedas sob o terreno)."
 }
