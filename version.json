@@ -1,9 +1,9 @@
 {
-  "version": "0.3.28",
+  "version": "0.3.29",
   "clientExe": "ArvandorOnline.exe",
   "authUrl": "https://sierra-bearing-bearing-nav.trycloudflare.com",
   "gameServerIp": "147.185.221.217",
   "gameServerPort": 30620,
-  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.3.28/ArvandorOnline_Client.zip",
-  "notes": "Alpha 0.3.28 - Decoracao vegetal 3D (hera procedural 24m) concluida na Scout Citadel e no Castelo dos Guardians, e correcao da linha de costa/penhasco junto as escadarias do Castelo dos Guardians (sem frestas ou quedas sob o terreno)."
+  "packageUrl": "https://github.com/arvandoradmin/Arvandor-Online/releases/download/v0.3.29/ArvandorOnline_Client.zip",
+  "notes": "Alpha 0.3.29 - Adensamento organico da hera 3D procedural nos Portais Antigos (PortalGuardians e PortalScouts), preservando integralmente aberturas, runas, vortice magico, desempenho e teletransporte."
 }
